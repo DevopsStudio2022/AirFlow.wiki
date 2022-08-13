@@ -1,7 +1,7 @@
 Welcome to the AirFlow Installation wiki!
 
 
-# PRE-REQUISITES:
+# PRE-REQUISITES
 1. Successful installation requires a Python 3 environment.
 2. Please keep the python3 upto date. 
      Ref ~ **https://www.python.org/downloads/**
